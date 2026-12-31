@@ -4,6 +4,10 @@ A text adventure engine for the terminal, in the spirit of the games people
 played on the ZX Spectrum and the Amstrad CPC. A game is a folder of markdown
 and JSON files; Spector reads it and plays it.
 
+![A bedroom at night drawn with coloured blocks, the text of the scene in Spanish below it, and a prompt to type commands](docs/images/demo.png)
+
+*The first scene of the [example game](examples/demo), in a terminal.*
+
 ## Status
 
 Play mode works: scenes with pictures in 16 colours, objects, inventory,
