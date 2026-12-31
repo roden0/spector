@@ -1,0 +1,21 @@
+{
+  "name": "banco de trabajo",
+  "aliases": ["banco", "mesa", "cajón", "cajones"],
+  "in_scene": "Un banco de trabajo ocupa toda la pared. Uno de sus cajones está entreabierto.",
+  "description": "Está cubierto de engranajes. Uno de los cajones no cierra bien.",
+  "actions": [
+    {
+      "verb": "open",
+      "when": "drawer_open",
+      "say": "El cajón ya está abierto."
+    },
+    {
+      "verb": "open",
+      "option": "Abrir el cajón del banco",
+      "when": "wears robe and not drawer_open",
+      "otherwise": "Tienes las manos tan heladas que no consigues sujetar el tirador. Te vendría bien algo de abrigo.",
+      "set": { "drawer_open": true },
+      "say": { "section": "open workbench" }
+    }
+  ]
+}

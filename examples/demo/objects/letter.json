@@ -1,0 +1,13 @@
+{
+  "name": "carta del relojero",
+  "aliases": ["carta", "sobre"],
+  "portable": true,
+  "description": "Un sobre amarillento con tu nombre. Dentro hay una carta que puedes leer.",
+  "actions": [
+    {
+      "verb": "read",
+      "option": "Leer la carta",
+      "say": { "section": "read letter" }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "cama",
+  "description": "Una cama de hierro, sin hacer. Todavía está caliente.",
+  "actions": [
+    {
+      "verb": "sleep",
+      "say": "Cierras los ojos, pero el silencio no te deja dormir. En casa de un relojero debería oírse algún tictac."
+    }
+  ]
+}

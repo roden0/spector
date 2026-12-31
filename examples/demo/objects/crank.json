@@ -1,0 +1,7 @@
+{
+  "name": "manivela de latón",
+  "portable": true,
+  "when": "drawer_open",
+  "in_scene": "En el cajón abierto hay una manivela.",
+  "description": "Pequeña y pesada. Encajaría en un reloj de pared."
+}

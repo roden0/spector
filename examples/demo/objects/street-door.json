@@ -1,0 +1,13 @@
+{
+  "name": "puerta de la calle",
+  "aliases": ["puerta", "engranaje", "cerradura"],
+  "actions": [
+    {
+      "verb": "open",
+      "when": "clock_running",
+      "otherwise": "No se mueve ni un milímetro. El engranaje de la cerradura está parado.",
+      "say": "Empujas la puerta, que gira sin hacer ruido.",
+      "goto": "street"
+    }
+  ]
+}

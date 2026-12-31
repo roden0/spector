@@ -1,0 +1,10 @@
+[package]
+name = "spector-picture"
+description = "Turns photos into 16-colour block pictures for the Spector engine"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+image.workspace = true
+spector-core = { path = "../spector-core" }

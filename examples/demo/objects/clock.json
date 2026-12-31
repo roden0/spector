@@ -1,0 +1,22 @@
+{
+  "name": "reloj de pared",
+  "in_scene": "A la derecha hay un gran reloj de pared.",
+  "actions": [
+    {
+      "verb": "use",
+      "with": "crank",
+      "option": "Dar cuerda al reloj con la manivela",
+      "when": "not clock_running",
+      "otherwise": "El reloj ya está en marcha.",
+      "set": { "clock_running": true },
+      "remove": ["crank"],
+      "say": "Giras la manivela hasta que no da más de sí. El reloj arranca, y algo se desbloquea en la puerta de la calle."
+    },
+    {
+      "verb": "wind",
+      "when": "clock_running",
+      "otherwise": "Falta una pieza para poder darle cuerda.",
+      "say": "El reloj ya está en marcha."
+    }
+  ]
+}

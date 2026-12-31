@@ -1,0 +1,31 @@
+[workspace]
+resolver = "3"
+members = ["crates/spector", "crates/spector-core", "crates/spector-picture"]
+default-members = ["crates/spector"]
+
+[workspace.package]
+version = "0.2.0"
+edition = "2024"
+license = "MIT"
+
+[workspace.dependencies]
+anyhow = "1"
+clap = { version = "4", features = ["derive"] }
+dirs = "6"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png"] }
+ratatui = "0.30"
+# The defaults bring in chrono, which this program does not use.
+rmcp = { version = "3", default-features = false, features = ["base64", "macros", "server", "transport-io"] }
+schemars = "1"
+serde = { version = "1", features = ["derive"] }
+# Files changed by the studio keep the order of their keys.
+serde_json = { version = "1", features = ["preserve_order"] }
+serde_yaml_ng = "0.10"
+textwrap = "0.16"
+tokio = { version = "1", features = ["rt"] }
+
+# Pictures are converted while playing, which is too slow without optimization.
+[profile.dev.package.image]
+opt-level = 3
+[profile.dev.package.spector-picture]
+opt-level = 3

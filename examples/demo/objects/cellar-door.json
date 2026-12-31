@@ -1,0 +1,22 @@
+{
+  "name": "puerta del sótano",
+  "aliases": ["puerta", "cerradura"],
+  "description": "Madera hinchada y una cerradura oxidada.",
+  "actions": [
+    {
+      "verb": "open",
+      "with": "rusty-key",
+      "option": "Abrir la puerta con la llave",
+      "when": "not cellar_open",
+      "otherwise": "La puerta ya está abierta.",
+      "set": { "cellar_open": true },
+      "say": "La cerradura cede con un chasquido."
+    },
+    {
+      "verb": "open",
+      "when": "cellar_open",
+      "otherwise": "Está cerrada con llave.",
+      "say": "Ya está abierta. El sótano queda al este."
+    }
+  ]
+}

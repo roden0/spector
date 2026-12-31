@@ -1,0 +1,6 @@
+{
+  "palette": "ansi",
+  "blocks": "quadrants",
+  "rows": 22,
+  "dither": true
+}
